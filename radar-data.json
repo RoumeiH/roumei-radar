@@ -706,9 +706,9 @@
     }
   ],
   "lastFetch": {
-    "durationMs": 824739,
-    "finishedAt": 1796267741043,
-    "total": 81
+    "durationMs": 306448,
+    "finishedAt": 1796288825319,
+    "total": 27
   },
   "results": {
     "h1781690700809|2026-06-17": [
@@ -63137,12 +63137,6 @@
     ],
     "h1781769126774|2026-12-03": [
       {
-        "ok": true,
-        "price": 3600,
-        "soldOut": false,
-        "ts": 1782218112262
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 3600,
@@ -63373,6 +63367,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267036027
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288564864
       }
     ],
     "h1781769126774|2026-12-04": [
@@ -139479,12 +139481,6 @@
     ],
     "h1781769146685|2026-12-03": [
       {
-        "ok": true,
-        "price": 2454,
-        "soldOut": false,
-        "ts": 1782237033595
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2454,
@@ -139715,6 +139711,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267534288
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 3587,
+        "soldOut": false,
+        "total": 3587,
+        "ts": 1796288753186
       }
     ],
     "h1781769146685|2026-12-04": [
@@ -179351,12 +179355,6 @@
     ],
     "h1781769152859|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782214689331
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": null,
@@ -179587,6 +179585,14 @@
         "soldOut": false,
         "total": 5976,
         "ts": 1796266978463
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 5976,
+        "soldOut": false,
+        "total": 5976,
+        "ts": 1796288543850
       }
     ],
     "h1781769152859|2026-12-04": [
@@ -218329,12 +218335,6 @@
     ],
     "h1781769163349|2026-12-03": [
       {
-        "ok": true,
-        "price": 3272,
-        "soldOut": false,
-        "ts": 1782226903752
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 3272,
@@ -218565,6 +218565,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267246670
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288638365
       }
     ],
     "h1781769163349|2026-12-04": [
@@ -257219,12 +257227,6 @@
     ],
     "h1781769167581|2026-12-03": [
       {
-        "ok": true,
-        "price": 2531,
-        "soldOut": false,
-        "ts": 1782239880882
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2734,
@@ -257455,6 +257457,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267631617
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288789668
       }
     ],
     "h1781769167581|2026-12-04": [
@@ -296125,12 +296135,6 @@
     ],
     "h1781769171454|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782237986142
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 1200,
@@ -296361,6 +296365,14 @@
         "soldOut": false,
         "total": 1650,
         "ts": 1796267567334
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 1650,
+        "soldOut": false,
+        "total": 1650,
+        "ts": 1796288765334
       }
     ],
     "h1781769171454|2026-12-04": [
@@ -335955,12 +335967,6 @@
     ],
     "h1781769175938|2026-12-03": [
       {
-        "ok": true,
-        "price": 2653,
-        "soldOut": false,
-        "ts": 1782216540831
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2653,
@@ -336191,6 +336197,14 @@
         "soldOut": false,
         "total": 3411,
         "ts": 1796267007359
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 3411,
+        "soldOut": false,
+        "total": 3411,
+        "ts": 1796288553989
       }
     ],
     "h1781769175938|2026-12-04": [
@@ -374861,12 +374875,6 @@
     ],
     "h1781769187957|2026-12-03": [
       {
-        "ok": true,
-        "price": 3985,
-        "soldOut": false,
-        "ts": 1782236054760
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": null,
@@ -375097,6 +375105,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267500856
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288739673
       }
     ],
     "h1781769187957|2026-12-04": [
@@ -413767,12 +413783,6 @@
     ],
     "h1781769194638|2026-12-03": [
       {
-        "ok": true,
-        "price": 4125,
-        "soldOut": false,
-        "ts": 1782229661496
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 4125,
@@ -414003,6 +414013,14 @@
         "soldOut": false,
         "total": 6400,
         "ts": 1796267339872
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 6400,
+        "soldOut": false,
+        "total": 6400,
+        "ts": 1796288683636
       }
     ],
     "h1781769194638|2026-12-04": [
@@ -527865,12 +527883,6 @@
     ],
     "h1781769230454|2026-12-03": [
       {
-        "ok": true,
-        "price": 2822,
-        "soldOut": false,
-        "ts": 1782223525843
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2822,
@@ -528101,6 +528113,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267156855
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288606413
       }
     ],
     "h1781769230454|2026-12-04": [
@@ -604551,12 +604571,6 @@
     ],
     "h1781769241917|2026-12-03": [
       {
-        "ok": true,
-        "price": 2772,
-        "soldOut": false,
-        "ts": 1782221048886
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2772,
@@ -604787,6 +604801,14 @@
         "soldOut": false,
         "total": 3999,
         "ts": 1796267095438
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 3999,
+        "soldOut": false,
+        "total": 3999,
+        "ts": 1796288586079
       }
     ],
     "h1781769241917|2026-12-04": [
@@ -643871,12 +643893,6 @@
     ],
     "h1781769250893|2026-12-03": [
       {
-        "ok": true,
-        "price": 3960,
-        "soldOut": false,
-        "ts": 1782219580926
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 3960,
@@ -644107,6 +644123,14 @@
         "soldOut": false,
         "total": 2500,
         "ts": 1796267065997
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288575460
       }
     ],
     "h1781769250893|2026-12-04": [
@@ -682753,12 +682777,6 @@
     ],
     "h1781777764851|2026-12-03": [
       {
-        "ok": true,
-        "price": 3318,
-        "soldOut": false,
-        "ts": 1782241835730
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 3836,
@@ -682989,6 +683007,14 @@
         "soldOut": false,
         "total": 5643,
         "ts": 1796267697906
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 5997,
+        "soldOut": false,
+        "total": 5997,
+        "ts": 1796288812932
       }
     ],
     "h1781777764851|2026-12-04": [
@@ -758935,12 +758961,6 @@
     ],
     "h1781777773154|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782228745366
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 7000,
@@ -759171,6 +759191,14 @@
         "soldOut": false,
         "total": 3960,
         "ts": 1796267308129
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288670624
       }
     ],
     "h1781777773154|2026-12-04": [
@@ -797841,12 +797869,6 @@
     ],
     "h1781777776380|2026-12-03": [
       {
-        "ok": true,
-        "price": 2592,
-        "soldOut": false,
-        "ts": 1782231513234
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2592,
@@ -798077,6 +798099,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267402922
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288705860
       }
     ],
     "h1781777776380|2026-12-04": [
@@ -873983,12 +874013,6 @@
     ],
     "h1781777783435|2026-12-03": [
       {
-        "ok": true,
-        "price": 2260,
-        "soldOut": false,
-        "ts": 1782238925860
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2659,
@@ -874219,6 +874243,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267599064
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288777814
       }
     ],
     "h1781777783435|2026-12-04": [
@@ -912937,12 +912969,6 @@
     ],
     "h1781777786558|2026-12-03": [
       {
-        "ok": true,
-        "price": 3122,
-        "soldOut": false,
-        "ts": 1782227816789
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 3122,
@@ -913173,6 +913199,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267277359
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288649701
       }
     ],
     "h1781777786558|2026-12-04": [
@@ -951843,12 +951877,6 @@
     ],
     "h1781777792635|2026-12-03": [
       {
-        "ok": true,
-        "price": 2552,
-        "soldOut": false,
-        "ts": 1782230603031
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2552,
@@ -952079,6 +952107,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267371177
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288694846
       }
     ],
     "h1781777792635|2026-12-04": [
@@ -1029103,12 +1029139,6 @@
     ],
     "h1781777799652|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782212773746
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": null,
@@ -1029339,6 +1029369,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796266949640
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288533950
       }
     ],
     "h1781777799652|2026-12-04": [
@@ -1068241,12 +1068279,6 @@
     ],
     "h1781777837466|2026-12-03": [
       {
-        "ok": true,
-        "price": 1949,
-        "soldOut": false,
-        "ts": 1782224639380
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 1821,
@@ -1068477,6 +1068509,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267187182
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288616440
       }
     ],
     "h1781777837466|2026-12-04": [
@@ -1107123,12 +1107163,6 @@
     ],
     "h1781777923339|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782240848558
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2975,
@@ -1107359,6 +1107393,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267664247
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288801704
       }
     ],
     "h1781777923339|2026-12-04": [
@@ -1183681,12 +1183723,6 @@
     ],
     "h1781777998976|2026-12-03": [
       {
-        "ok": true,
-        "price": 3958,
-        "soldOut": false,
-        "ts": 1782225784186
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 4222,
@@ -1183917,6 +1183953,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267216960
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288627156
       }
     ],
     "h1781777998976|2026-12-04": [
@@ -1334495,12 +1334539,6 @@
     ],
     "h1781778269321|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782235084347
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": null,
@@ -1334731,6 +1334769,14 @@
         "soldOut": false,
         "total": 7431,
         "ts": 1796267467734
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 7431,
+        "soldOut": false,
+        "total": 7431,
+        "ts": 1796288728852
       }
     ],
     "h1781778269321|2026-12-04": [
@@ -1672897,12 +1672943,6 @@
     ],
     "h1781778819496|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782210855044
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 2536,
@@ -1673133,6 +1673173,14 @@
         "soldOut": false,
         "total": 6379,
         "ts": 1796266921877
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": 6379,
+        "soldOut": false,
+        "total": 6379,
+        "ts": 1796288524285
       }
     ],
     "h1781778819496|2026-12-04": [
@@ -1749591,12 +1749639,6 @@
     ],
     "h1781779250700|2026-12-03": [
       {
-        "ok": true,
-        "price": null,
-        "soldOut": true,
-        "ts": 1782234168808
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": null,
@@ -1749827,6 +1749869,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267435745
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288717091
       }
     ],
     "h1781779250700|2026-12-04": [
@@ -1788545,12 +1788595,6 @@
     ],
     "h1781779443833|2026-12-03": [
       {
-        "ok": true,
-        "price": 1832,
-        "soldOut": false,
-        "ts": 1782222300927
-      },
-      {
         "nights": 1,
         "ok": true,
         "price": 1832,
@@ -1788781,6 +1788825,14 @@
         "soldOut": true,
         "total": null,
         "ts": 1796267125592
+      },
+      {
+        "nights": 1,
+        "ok": true,
+        "price": null,
+        "soldOut": true,
+        "total": null,
+        "ts": 1796288596247
       }
     ],
     "h1781779443833|2026-12-04": [
@@ -1860312,8 +1860364,8 @@
       "days": 1,
       "enabled": true,
       "id": "s1785405678330504",
-      "lastRun": 1796202564834,
-      "lastRunDay": "2026-12-02",
+      "lastRun": 1796288825334,
+      "lastRunDay": "2026-12-03",
       "start": "today",
       "time": "17:00",
       "weekdays": [
@@ -1873675,6 +1873727,10 @@
       {
         "count": 369,
         "ts": 1796267727945
+      },
+      {
+        "count": 342,
+        "ts": 1796288823770
       }
     ],
     "2026-12-04": [
@@ -1876847,6 +1876903,6 @@
     "city": "台北",
     "url": "https://www.booking.com/searchresults.zh-tw.html?ss=%E5%8F%B0%E5%8C%97&ssne=%E5%8F%B0%E5%8C%97&ssne_untouched=%E5%8F%B0%E5%8C%97&highlighted_hotels=173172&label=metagha-link-LUTW-hotel-173172_dev-desktop_los-1_bw-0_dow-Thursday_defdate-1_room-0_gstadt-2_rateid-dg_aud-0_gacid-21404718441_mcid-10_ppa-0_clrid-0_ad-1_gstkid-0_checkin-20260716_ppt-G_lp-2158_r-443556355924384260&aid=1288258&lang=zh-tw&sb=1&src_elem=sb&src=searchresults&dest_id=-2637882&dest_type=city&checkin=2026-07-16&checkout=2026-07-17&group_adults=2&no_rooms=1&group_children=0"
   },
-  "_savedAt": 1796267745613,
+  "_savedAt": 1796288830644,
   "_v": 1
 }
